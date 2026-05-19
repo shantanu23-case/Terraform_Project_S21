@@ -1,0 +1,5 @@
+flask
+gunicorn
+fastapi
+uvicorn
+openai
