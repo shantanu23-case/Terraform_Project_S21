@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: crash-app
+  namespace: self-heal
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: crash-app
+
+  template:
+    metadata:
+      labels:
+        app: crash-app
+
+    spec:
+      containers:
+      - name: crash-app
+        image: busybox
+
+        command:
+        - "/bin/sh"
+
+        args:
+        - "-c"
+        - "exit 1"

@@ -1,0 +1,5 @@
+webhook-
+
+curl -H "Content-Type: application/json" -d '{"content":"Hello from EKS Self-Healer"}' https://discord.com/api/webhooks/1508180074405560511/bSIIYvWji3VH9HDMALnP1WYk7fCw8yZjbSyhKkEKeSc5M4O5zR83fdG27aNm8UMlmsHC
+
+export DISCORD_WEBHOOK="https://discord.com/api/webhooks/1508180074405560511/bSIIYvWji3VH9HDMALnP1WYk7fCw8yZjbSyhKkEKeSc5M4O5zR83fdG27aNm8UMlmsHC"
